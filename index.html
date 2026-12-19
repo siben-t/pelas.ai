@@ -3,19 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pelas AI: AI can balance the scales. Our mission begins in Addis Ababa.</title>
-<meta name="description" content="Pelas AI puts frontier AI, and the coaching to use it, in the hands of the people who create jobs, starting with founders and small-business owners in Addis Ababa.">
+<title>Pelas AI: AI can balance the scales. From Washington, D.C. to Addis Ababa.</title>
+<meta name="description" content="Pelas AI puts frontier AI, and the coaching to use it, in the hands of the people who create jobs. Empowering founders and small-business owners from the Washington, D.C. area, home to the largest Ethiopian community in the United States, to Addis Ababa.">
 <meta name="theme-color" content="#090B24">
 <link rel="canonical" href="https://pelas.ai/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://pelas.ai/">
-<meta property="og:title" content="Pelas AI: AI can balance the scales. Our mission begins in Addis Ababa.">
-<meta property="og:description" content="Frontier AI, and the coaching to use it, in the hands of the founders and small-business owners of Addis Ababa.">
+<meta property="og:title" content="Pelas AI: AI can balance the scales. From Washington, D.C. to Addis Ababa.">
+<meta property="og:description" content="Frontier AI, and the coaching to use it, for founders and small-business owners, from the Washington, D.C. area, home to the largest Ethiopian community in the United States, to Addis Ababa.">
 <meta property="og:site_name" content="Pelas AI">
 <meta property="og:image" content="https://pelas.ai/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Addis Ababa at night, under the words: AI can balance the scales. Our mission begins in Addis Ababa.">
+<meta property="og:image:alt" content="Addis Ababa at night, under the words: AI can balance the scales. From Washington, D.C. to Addis Ababa.">
 <meta name="twitter:card" content="summary_large_image">
 <script>document.documentElement.className='js'</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23090B24'/%3E%3Ccircle cx='16' cy='22' r='6.5' fill='%23F5C518'/%3E%3Crect x='4' y='11' width='24' height='3' rx='1.5' fill='%23fff'/%3E%3C/svg%3E">
@@ -46,8 +46,9 @@ li{text-wrap:pretty}
 .src{font-size:.85rem;color:var(--mute);max-width:none}
 /* A link from the nav stops with its heading clear of the floating nav. */
 #ready{scroll-margin-top:1.5rem}
-#program{scroll-margin-top:3.5rem}
-#funders,#owners,#plan{scroll-margin-top:5.5rem}
+#cities{scroll-margin-top:3.5rem}
+#program{scroll-margin-top:1.5rem}
+#funders,#owners,#dc,#plan{scroll-margin-top:5.5rem}
 .skip{position:absolute;left:-999rem}
 .skip:focus{left:1rem;top:1rem;background:var(--gold);color:var(--ink);padding:.5rem .8rem;z-index:20}
 
@@ -63,8 +64,8 @@ li{text-wrap:pretty}
 /* floating nav */
 .pill{position:fixed;z-index:10;top:.8rem;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:1.5rem;padding:.4rem .4rem .4rem 1.1rem;border-radius:999px;background:rgba(9,11,36,.72);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.14);color:#fff;white-space:nowrap}
 .brand{display:flex;align-items:center;gap:.55rem;font-family:var(--serif);font-size:1.3rem;letter-spacing:-.01em;text-decoration:none}
-.brand svg{width:1.6rem;height:1.6rem}
-.pill .links{display:flex;gap:1.3rem;font-size:.95rem}
+.brand svg{width:1.6rem;height:1.6rem;position:relative;top:-.25rem}
+.pill .links{display:flex;gap:1.15rem;font-size:.95rem}
 .pill .links a{text-decoration:none;opacity:.78}
 .pill .links a:hover{opacity:1}
 .pill .btn{padding:.5rem 1rem;font-size:.92rem}
@@ -80,9 +81,13 @@ li{text-wrap:pretty}
 .band{margin:0;position:relative;background:var(--night)}
 .band img{display:block;width:100%;height:clamp(16rem,46vw,36rem);object-fit:cover;object-position:50% 60%}
 .band figcaption{position:absolute;right:1rem;bottom:.7rem;font-size:.78rem;color:rgba(255,255,255,.8);text-shadow:0 1px 3px rgba(0,0,0,.9)}
+/* Washington by day: keep the statue on the dome in frame, and the credit on the sky. */
+.band.dc img{height:clamp(16rem,46vw,42rem);object-position:50% 2%}
+.band.dc figcaption{top:.7rem;bottom:auto}
 @media (max-width:700px){.hero .photo{object-position:86% 50%}.hero .scrim{background:linear-gradient(180deg,rgba(4,6,26,.8) 0%,rgba(4,6,26,.62) 55%,rgba(4,6,26,.85) 100%)}.hero .place .wrap{flex-wrap:wrap;row-gap:.2rem}}
 .hero .wrap{position:relative;padding-top:clamp(7rem,17vh,11rem);padding-bottom:16rem}
-h1{font-size:clamp(2.9rem,6.3vw,5.7rem);line-height:.98;letter-spacing:-.026em}
+/* Below about 526 px the headline is sized to the screen, so each of its three lines holds: "AI can balance the scales." / "From Washington, D.C." / "to Addis Ababa." */
+h1{font-size:min(clamp(2.9rem,6.3vw,5.7rem),calc((100vw - 3rem)/10.3));line-height:.98;letter-spacing:-.026em}
 h1 span{display:block}
 .hero .wrap>p{font-size:clamp(1.1rem,1.6vw,1.3rem);line-height:1.5;max-width:41ch;margin:1.8rem 0 2.1rem;color:rgba(255,255,255,.9);text-wrap:balance;text-shadow:0 1px 14px rgba(4,6,26,.85)}
 .acts{display:flex;flex-wrap:wrap;gap:.8rem}
@@ -126,7 +131,22 @@ h1 span{display:block}
 
 /* day sections */
 .light{background:var(--paper);padding:7rem 0}
-.program{padding-top:3rem}
+/* two capitals: one beam, a day pan for Washington and a night pan for Addis, in the order of the headline and the map */
+.two{padding:3rem 0 4rem}
+.two .beamline::after{box-shadow:0 0 0 6px var(--paper)}
+.caps{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem;margin-top:2.4rem}
+.cty{border-radius:24px;padding:2.1rem;display:flex;flex-direction:column;align-items:flex-start;background:var(--card);border:1px solid var(--line)}
+.cty .k{display:block;font-size:.9rem;font-weight:600;color:var(--amber);margin-bottom:.5rem}
+.cty h3{font-size:clamp(1.7rem,2.8vw,2.3rem)}
+.cty h3 .am{display:block;font-size:.62em;letter-spacing:0;margin-top:.35rem;color:var(--gold)}
+.cty p{color:var(--mute);font-size:1.02rem;margin:.9rem 0 1.5rem;max-width:44ch}
+.cty a{margin-top:auto;font-weight:600;text-decoration-thickness:1px;text-underline-offset:.22em}
+.cty a:hover{text-decoration-thickness:2px}
+.c-addis{background:var(--night);border-color:var(--night);color:#fff}
+.c-addis .k{color:var(--gold)}
+.c-addis p{color:rgba(255,255,255,.72)}
+.two .src{margin:1.4rem 0 0}
+.program{padding-top:5.5rem}
 .bento{display:grid;grid-template-columns:repeat(12,1fr);gap:1.25rem;margin-top:3.5rem}
 .tile{border-radius:24px;padding:2.1rem;background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;min-height:20rem}
 .tile p{color:var(--mute);font-size:1.02rem;margin:.6rem 0 0;max-width:44ch}
@@ -165,6 +185,9 @@ h1 span{display:block}
 }}
 
 .doors .wrap{display:grid;grid-template-columns:1fr 1fr;gap:1.25rem}
+.d-fund{grid-column:1/-1;display:grid!important;grid-template-columns:1fr 1fr;gap:0 4rem}
+.d-fund>div{display:flex;flex-direction:column;align-items:flex-start}
+.d-fund>div>p:last-child{margin-bottom:0}
 .door{border-radius:24px;padding:2.6rem;display:flex;flex-direction:column;align-items:flex-start}
 .door h2{font-size:clamp(1.9rem,3.4vw,2.8rem);max-width:14ch;margin-bottom:1.2rem}
 .door ul{margin:0 0 1.3rem;padding-left:1.15rem}
@@ -190,26 +213,37 @@ h1 span{display:block}
 .mapwrap{position:relative;width:100%;max-width:38rem;margin:0 auto}
 #map{display:block;width:100%;aspect-ratio:72/75}
 .pin,.city{position:absolute;border-radius:50%;transform:translate(-50%,-50%)}
-.pin{z-index:2;width:.75rem;height:.75rem;background:#FFF6D0;box-shadow:0 0 0 3px rgba(245,197,24,.45),0 0 24px 7px rgba(255,214,110,.75)}
+.pin{z-index:2;width:.75rem;height:.75rem;opacity:0;background:#FFF6D0;box-shadow:0 0 0 3px rgba(245,197,24,.45),0 0 24px 7px rgba(255,214,110,.75)}
 .pin::before,.pin::after{content:"";position:absolute;left:50%;top:50%;width:.75rem;height:.75rem;border-radius:50%;border:1.5px solid rgba(255,214,110,.75);transform:translate(-50%,-50%);animation:ring 5s cubic-bezier(.2,.6,.3,1) infinite}
 .pin::after{animation-delay:2.5s}
 @keyframes ring{0%{width:.75rem;height:.75rem;opacity:.9}100%{width:22rem;height:22rem;opacity:0}}
-.pin em{position:absolute;left:50%;bottom:1.35rem;transform:translateX(-50%);font-style:normal;font-weight:600;font-size:.92rem;color:#fff;white-space:nowrap;text-shadow:0 1px 8px #090B24,0 0 2px #090B24}
+.pin em{position:absolute;left:50%;bottom:1.35rem;transform:translateX(-50%);font-style:normal;font-weight:600;font-size:.92rem;color:#fff;white-space:nowrap;text-shadow:0 1px 8px #090B24,0 0 2px #090B24;opacity:var(--l,1)}
+/* San Francisco and Washington: smaller, no rings, their names set to one side so they stay inside the box. */
+.pin.s{width:.55rem;height:.55rem;box-shadow:0 0 0 2px rgba(245,197,24,.4),0 0 16px 4px rgba(255,214,110,.6)}
+.pin.s::before,.pin.s::after{content:none}
+.pin.s em{bottom:1rem;padding:.05rem .5rem;border-radius:999px;background:rgba(9,11,36,.72);font-size:.86rem}
+.p-sf em{left:-.55rem;transform:none}
+.p-dc em{left:auto;right:-.55rem;transform:none}
+@media (max-width:380px){.pin.p-sf em{bottom:auto;top:1rem}}
 .city{width:.3rem;height:.3rem;background:#FFF1B8;box-shadow:0 0 8px 2.5px rgba(255,214,110,.6);opacity:0;transition:opacity .9s var(--d)}
 .on .city{opacity:1}
 .anim .city{transition:none}
 .mapwrap::before{content:"";position:absolute;left:var(--ax);top:var(--ay);width:78%;aspect-ratio:1;border-radius:50%;background:radial-gradient(circle closest-side,rgba(245,170,40,.36),rgba(245,170,40,.15) 26%,rgba(245,170,40,.05) 56%,rgba(245,170,40,0));transform:translate(-50%,-50%) scale(.15);opacity:0;transition:opacity 1.4s,transform 3.2s cubic-bezier(.2,.7,.2,1)}
-.mapwrap.on::before{opacity:1;transform:translate(-50%,-50%)}
-.cap{grid-column:1/-1;margin:0;max-width:none;font-size:.9rem;color:rgba(255,255,255,.55)}
+.mapwrap.lit::before{opacity:1;transform:translate(-50%,-50%)}
+.cap{grid-column:1/-1;margin:0;max-width:none;font-size:.9rem;color:rgba(255,255,255,.55);text-wrap:balance}
 
 .letter{background:var(--card);padding-top:0}
-.letter .wrap{max-width:49rem;border-top:1px solid var(--line);padding-top:6rem}
+.letter .wrap{max-width:49rem;border-top:1px solid var(--line);padding-top:6rem;display:flex;flex-direction:column}
 .letter h2{margin-bottom:2.2rem}
 .letter .body p{font-family:var(--serif);font-size:clamp(1.25rem,2vw,1.5rem);line-height:1.5;letter-spacing:-.005em;max-width:none;margin-bottom:1.3rem}
-.portrait{float:right;width:min(13rem,36%);margin:.3rem 0 1.4rem 2.2rem;shape-outside:margin-box}
+/* The photograph sits under the letter, right above the name, at every width (the Owner, 12-19). The markup keeps it first; order moves it. */
+.portrait{order:1;width:min(13rem,40%);margin:.9rem 0 0}
 .portrait img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:14px;filter:saturate(.92)}
 .sig{font-family:var(--serif);font-style:italic;font-size:1.9rem;margin:2.2rem 0 .2rem}
 .bio{color:var(--mute);font-size:.98rem;max-width:56ch}
+.letter .sig{order:2;margin-top:1.5rem}
+.letter .bio{order:2;margin-bottom:0}
+.letter .creds{order:2}
 .creds{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;margin-top:2.2rem;padding-top:1.7rem;border-top:1px solid var(--line)}
 .creds b{display:block;font-size:.9rem;font-weight:600;color:var(--amber);margin-bottom:.4rem}
 .creds p{color:var(--mute);font-size:.98rem;margin:0;max-width:none}
@@ -220,7 +254,7 @@ h1 span{display:block}
 .finale h2{margin:0 auto 2rem;max-width:none}
 .finale .acts{justify-content:center}
 .finale .mail{margin:1.4rem auto 0;color:var(--mute);font-size:1rem;max-width:none}
-#field{display:block;width:100%;height:clamp(11rem,22vw,17rem);margin-top:2rem}
+#field{display:block;width:100%;height:max(11rem,21vw);margin-top:2rem}
 #field path{fill:none;stroke:var(--ink);stroke-width:1.5;opacity:.55}
 .fl{transform-box:fill-box;transform-origin:50% 100%;transform:scale(.3,0);opacity:0;transition:transform 1.2s cubic-bezier(.2,.8,.2,1) var(--d),opacity .3s linear var(--d)}
 .on .fl{transform:none;opacity:1}
@@ -228,31 +262,39 @@ h1 span{display:block}
 footer{background:var(--night);color:rgba(255,255,255,.7);padding:2.6rem 0;font-size:.95rem}
 footer p{margin:0 0 .35rem;max-width:none}
 footer .legal{color:#fff;font-weight:600}
+/* The note an email link shows when it copies its address. */
+.copied{position:fixed;left:50%;bottom:1.5rem;z-index:20;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 2rem);margin:0;padding:.75rem 1.2rem;border-radius:14px;background:var(--ink);color:#fff;font-size:.95rem;line-height:1.45;text-align:center;box-shadow:0 12px 32px rgba(0,0,0,.28);opacity:0;transition:opacity .3s;pointer-events:none}
+.copied.on{opacity:1}
 
 @media (max-width:900px){
   .pill .links{display:none}
-  .ready .cols,.doors .wrap,.mapbox,.creds{grid-template-columns:1fr;gap:2.5rem}
+  .ready .cols,.doors .wrap,.mapbox,.creds,.caps,.d-fund{grid-template-columns:1fr;gap:2.5rem}
+  .caps,.d-fund{gap:1.25rem}
+  .d-fund{display:flex!important;gap:0}
+  .d-fund>div{display:contents}
+  .d-fund .btn,.d-fund .mail{order:1}
+  .d-fund .btn{margin-top:.4rem}
+  .cty{padding:1.6rem}
+  .two{padding-top:2rem}
   .pans{grid-template-columns:1fr;gap:1.2rem}
   .beamline{margin-top:2.5rem}
   .t-coach{grid-template-columns:1fr;gap:1.6rem}
   .weeks{grid-template-rows:none;grid-auto-flow:row}
   .creds{gap:1.5rem}
-  .letter .wrap{display:flex;flex-direction:column;padding-top:4rem}
-  .portrait{float:none;order:1;width:min(14rem,70%);margin:.7rem 0 0}
-  .letter .sig{order:2;margin-top:1.5rem}
-  .letter .bio{order:2;margin-bottom:0}
-  .letter .creds{order:2}
+  .letter .wrap{padding-top:4rem}
+  .portrait{width:min(14rem,70%);margin:.7rem 0 0}
   .pay{margin:0}
   .stats{grid-template-columns:1fr;gap:1.8rem}
   .stats{margin-top:3.5rem}
   .bento{grid-template-columns:1fr}
   .tile{grid-column:auto!important;min-height:0;padding:1.6rem}
   .light{padding:4.5rem 0}
-  .program{padding-top:2rem}
+  .program{padding-top:4rem}
   .door{padding:1.8rem}
   .mapbox{padding:2.2rem 1.3rem 1.6rem}
   .hero .wrap{padding-bottom:13rem}
-  #program{scroll-margin-top:4.5rem}
+  #cities{scroll-margin-top:4.5rem}
+  #program{scroll-margin-top:2rem}
   #word,#join{scroll-margin-top:2rem}
   #plan{scroll-margin-top:1.5rem}
 }
@@ -267,7 +309,7 @@ footer .legal{color:#fff;font-weight:600}
     <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="21" r="7" fill="#F5C518"/><rect x="2" y="12.5" width="28" height="3" rx="1.5" fill="#fff"/></svg>
     Pelas AI
   </a>
-  <span class="links"><a href="#ready">Why Addis</a><a href="#program">The program</a><a href="#word">Our word</a><a href="#letter">The founder</a><a href="#plan">The ambition</a></span>
+  <span class="links"><a href="#ready">Why Addis</a><a href="#cities">Two capitals</a><a href="#program">The program</a><a href="#word">Our word</a><a href="#letter">The founder</a><a href="#plan">The ambition</a></span>
   <a class="btn gold" href="#join">Fund a cohort</a>
 </nav>
 
@@ -276,11 +318,11 @@ footer .legal{color:#fff;font-weight:600}
   <picture><source media="(max-width:700px)" srcset="hero-1100.webp"><img class="photo" src="hero.webp" srcset="hero-1100.webp 1100w, hero.webp 1920w" sizes="100vw" alt="" width="1920" height="1080" decoding="async" fetchpriority="high" onload="this.classList.add('on')"></picture>
   <div class="scrim" aria-hidden="true"></div>
   <div class="wrap">
-    <h1><span>AI can balance the scales.</span><span>Our mission begins in Addis Ababa.</span></h1>
-    <p>Pelas AI puts frontier AI, and the coaching to use it, in the hands of the people who create jobs: the founders and small-business owners of Addis Ababa.</p>
+    <h1><span>AI can balance the scales.</span><span>From Washington,&nbsp;D.C. to Addis&nbsp;Ababa.</span></h1>
+    <p>Pelas AI puts frontier AI, and the coaching to use it, in the hands of the people who create jobs. Empowering founders and small-business owners from Washington,&nbsp;D.C. to Addis&nbsp;Ababa.</p>
     <div class="acts">
       <a class="btn gold" href="#join">Fund a cohort</a>
-      <a class="btn ghost" href="#owners">Apply from Addis</a>
+      <a class="btn ghost" href="#dc">For business owners</a>
     </div>
     <p class="by">Founded by Siben Temesgen, who worked on safety and policy evaluations at xAI.</p>
   </div>
@@ -334,10 +376,35 @@ footer .legal{color:#fff;font-weight:600}
   <svg class="ridge" viewBox="0 0 1200 160" preserveAspectRatio="none" aria-hidden="true"><path d="M0 160V96c90-30 170-52 270-40 96 12 150 58 250 52 110-6 170-70 290-74 130-4 190 44 280 50 50 3 84-4 110-12v88z" fill="#FBFAF6"/></svg>
 </section>
 
+<section class="light two" id="cities">
+  <div class="wrap">
+    <h2>One community, two capitals.</h2>
+    <p class="lead">The Washington, D.C. area is home to the largest Ethiopian community in the United States. One program and one set of playbooks, for owners in both cities.</p>
+    <div class="beamline" aria-hidden="true"></div>
+    <div class="caps">
+      <div class="cty c-wash">
+        <span class="k">Where it starts</span>
+        <h3>Washington, D.C. area</h3>
+        <p>Free, hands-on workshops with community hosts, planned to begin in early&nbsp;2027, and working sessions inside owners’ businesses. A ten-week program is planned to follow.</p>
+        <a href="#dc">For business owners in the D.C. area</a>
+      </div>
+      <div class="cty c-addis">
+        <span class="k">Where it leads</span>
+        <h3>Addis Ababa <span class="am" lang="am">አዲስ አበባ</span></h3>
+        <p>A twenty-firm pilot, planned for 1&nbsp;February to 9&nbsp;April&nbsp;2027, with a clinic every week at a partner hub.</p>
+        <a href="#owners">For business owners in Addis</a>
+      </div>
+    </div>
+    <p class="src">Source: <a href="https://www.migrationpolicy.org/sites/default/files/publications/RAD-Ethiopia.pdf">Migration Policy Institute, 2014</a>.</p>
+  </div>
+</section>
+
+<figure class="band dc"><img src="washington-capitol.webp" alt="The U.S. Capitol under a clear blue sky" width="1600" height="1067" loading="lazy" decoding="async"><figcaption>Washington, D.C. Photo: Demian Du, Unsplash</figcaption></figure>
+
 <section class="light program" id="program">
   <div class="wrap">
     <h2>Everything an owner needs to put AI to work.</h2>
-    <p class="lead">A seat, a coach and ten weeks of real work. Free for every firm.</p>
+    <p class="lead">A seat, a coach and ten weeks of real work, free for every firm in a cohort. In Washington, free workshops will come first. The first cohort is planned for Addis&nbsp;Ababa.</p>
     <div class="bento">
       <div class="tile t-select">
         <span class="k">Select</span>
@@ -360,7 +427,7 @@ footer .legal{color:#fff;font-weight:600}
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#0B0E2A"/><path d="m7 12.5 3.3 3.3L17 9" fill="none" stroke="#F5C518" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Seat set up</li>
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#0B0E2A"/><path d="m7 12.5 3.3 3.3L17 9" fill="none" stroke="#F5C518" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Three tasks chosen</li>
             <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#0B0E2A"/><path d="m7 12.5 3.3 3.3L17 9" fill="none" stroke="#F5C518" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Starting numbers recorded</li>
-            <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#0B0E2A"/><path d="m7 12.5 3.3 3.3L17 9" fill="none" stroke="#F5C518" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mobile data topped up</li>
+            <li><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#0B0E2A"/><path d="m7 12.5 3.3 3.3L17 9" fill="none" stroke="#F5C518" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Mobile data topped up, in Addis</li>
           </ul>
         </div>
       </div>
@@ -368,7 +435,7 @@ footer .legal{color:#fff;font-weight:600}
         <div>
           <span class="k">Coach</span>
           <h3>Ten weeks of real work</h3>
-          <p>A clinic every week at a partner hub in Addis, a playbook for that week’s task, and a group chat in between.</p>
+          <p>A clinic every week at a partner hub in the owner’s own city, a playbook for that week’s task, and a group chat in between.</p>
         </div>
         <ol class="weeks">
           <li>Setup, safe use, and choosing three tasks</li>
@@ -396,10 +463,10 @@ footer .legal{color:#fff;font-weight:600}
       <div>
         <span class="to">To every owner</span>
         <ul class="vows">
-          <li><h3>Free for every owner.</h3><p>The seat and the coaching cost a firm nothing. We tell every owner plainly when the seat ends.</p></li>
-          <li><h3>Chosen in the open.</h3><p>A rubric published before applications open, and an open draw, will decide who gets a seat. The same rule for everyone.</p></li>
+          <li><h3>Free for every owner.</h3><p>Workshops and coaching cost a firm nothing, and neither does a seat we provide in a cohort. We tell every owner plainly when a seat ends.</p></li>
+          <li><h3>Chosen in the open.</h3><p>Workshops will be open to every owner who fits the list. For a cohort, a rubric published before applications open, and an open draw if more firms qualify than there are places, will decide who gets a seat. The same rule for everyone.</p></li>
           <li><h3>Their business, their story.</h3><p>An owner’s numbers stay in confidence. A name, a photo or a quote is shared only with written consent.</p></li>
-          <li><h3>Rooted in Addis.</h3><p>Clinics will be held in the city, at a partner hub, with a local lead. Applications open only once both have agreed in writing.</p></li>
+          <li><h3>Rooted in both cities.</h3><p>In Washington, workshops will be held with community hosts. In Addis, clinics will be held at a partner hub, with a local lead, and applications open only once the hub and the lead have agreed in writing.</p></li>
         </ul>
       </div>
       <div>
@@ -423,8 +490,9 @@ footer .legal{color:#fff;font-weight:600}
       <p>At xAI I worked on the safety and policy evaluations that informed a frontier model’s release decisions. I have seen how much these tools can do in the right hands.</p>
       <p>I have also seen, first hand, how many educated and ambitious graduates Ethiopia has. What turns that talent into livelihoods is an employer who is growing: a founder, a workshop owner, someone who decides to hire.</p>
       <p>So that is where I want AI to land first. A firm that grows, hires. One company that succeeds can change a great many lives.</p>
+      <p>I live in the Washington, D.C. area, home to the largest Ethiopian community in the country. I plan to begin here, beside owners in their own businesses, and to go from here to Addis&nbsp;Ababa.</p>
       <p>Pelas comes from the Hebrew word for a balance scale. That is the whole idea: using AI to reduce inequality and open up opportunity, so that where a founder starts no longer decides how far they can go.</p>
-      <p>We plan to start with twenty firms, and to share everything we learn. Every promise on this page has my name on it.</p>
+      <p>Our first cohort in Addis is planned for twenty firms, and we will share everything we learn. Every promise on this page has my name on it.</p>
     </div>
     <p class="sig">Siben Temesgen</p>
     <p class="bio">Founder, Pelas AI</p>
@@ -438,20 +506,38 @@ footer .legal{color:#fff;font-weight:600}
 <section class="light doors" id="join">
   <div class="wrap">
     <div class="door d-fund" id="funders">
-      <h2>Fund a cohort.</h2>
-      <p>For AI labs, foundations and funders who believe AI should benefit everyone. A fixed number of firms, a fixed length, a budget that shows every line, and a report date. You receive:</p>
+      <div>
+        <h2>Fund a cohort.</h2>
+        <p>For AI labs, foundations and funders who believe AI should benefit everyone. A fixed number of firms, a fixed length, a budget that shows every line, and a report date.</p>
+        <p>Two ways to start: provide the seats for a cohort, or fund the cohort itself.</p>
+        <p>Pelas AI is a company you contract with: a fixed deliverable, and a budget that shows where every dollar goes.</p>
+        <a class="btn gold" href="mailto:siben@pelas.ai?subject=Concept%20note%20request">Ask for the concept note</a>
+        <p class="mail"><a href="mailto:siben@pelas.ai">siben@pelas.ai</a></p>
+      </div>
+      <div>
+        <p>You receive:</p>
+        <ul>
+          <li>A vetted cohort, chosen by a published rubric and an open draw</li>
+          <li>The tools in weekly use, with the numbers to show it</li>
+          <li>Outcomes at ten weeks, six months and a year, beside a comparison group</li>
+          <li>Stories from owners, told with their written consent</li>
+          <li>A public report with every number</li>
+        </ul>
+        <p>From early&nbsp;2027 the same playbooks are planned to be in use with owners in the Washington, D.C. area. The Addis pilot is planned for 1&nbsp;February to 9&nbsp;April&nbsp;2027: twenty firms, with a waitlist group of twenty. Results by 30&nbsp;April&nbsp;2027.</p>
+      </div>
+    </div>
+    <div class="door d-own" id="dc">
+      <h2>Run a business in the D.C. area?</h2>
+      <p>You can take part if:</p>
       <ul>
-        <li>A vetted cohort, chosen by a published rubric and an open draw</li>
-        <li>The tools in weekly use, with the numbers to show it</li>
-        <li>Outcomes at ten weeks, six months and a year, beside a comparison group</li>
-        <li>Stories from owners, told with their written consent</li>
-        <li>A public report with every number</li>
+        <li>You run the business yourself, in D.C., suburban Maryland or Northern Virginia</li>
+        <li>It is independently owned, with fifty or fewer people working in it</li>
+        <li>You have a smartphone or a laptop, and one task you want to be easier</li>
       </ul>
-      <p>Two ways to start: provide the seats for a cohort, or fund the cohort itself.</p>
-      <p>The pilot is planned for 1&nbsp;February to 9&nbsp;April&nbsp;2027: twenty firms in Addis Ababa, with a waitlist group of twenty. Results by 30&nbsp;April&nbsp;2027.</p>
-      <p>Pelas AI is a company you contract with: a fixed deliverable, and a budget that shows where every dollar goes.</p>
-      <a class="btn gold" href="mailto:siben@pelas.ai?subject=Concept%20note%20request">Ask for the concept note</a>
-      <p class="mail"><a href="mailto:siben@pelas.ai">siben@pelas.ai</a></p>
+      <p>It costs you nothing. Workshops will be hands-on and held with community hosts. Every owner who fits the list above is welcome.</p>
+      <p>The first workshops are planned for early&nbsp;2027.</p>
+      <a class="btn ink" href="mailto:hello@pelas.ai?subject=Tell%20me%20when%20workshops%20begin">Tell me when workshops begin</a>
+      <p class="mail"><a href="mailto:hello@pelas.ai">hello@pelas.ai</a></p>
     </div>
     <div class="door d-own" id="owners">
       <h2>Run a business in Addis?</h2>
@@ -474,18 +560,19 @@ footer .legal{color:#fff;font-weight:600}
   <div class="wrap">
     <div class="mapbox">
       <div>
-        <h2>From one city to a continent.</h2>
+        <h2>From&nbsp;D.C. to&nbsp;Addis to&nbsp;a&nbsp;continent.</h2>
         <ol class="route">
+          <li><b>Washington, D.C. area</b><span>Free workshops and working sessions, planned to begin in early 2027.</span></li>
           <li><b>Addis Ababa</b><span>A twenty-firm pilot, planned for early 2027. Then cohorts of two hundred.</span></li>
           <li><b>Ethiopia’s other cities</b><span>Once Addis has six-month results.</span></li>
           <li><b>Across Africa, and beyond</b><span>Once Ethiopia has shown what works.</span></li>
         </ol>
       </div>
       <div class="mapwrap" id="mapwrap" data-on>
-        <canvas id="map" role="img" aria-label="A map of Africa drawn in dots. A light starts at Addis Ababa and spreads until the whole continent is lit, again and again."></canvas>
-        <span class="pin"><em>Addis Ababa</em></span>
+        <canvas id="map" role="img" aria-label="A map drawn in dots. A light starts in San Francisco and spreads across the United States to Washington, D.C. From there it crosses to Addis Ababa and spreads until the whole of Africa is lit, again and again."></canvas>
+        <span class="pin s p-sf"><em>San Francisco</em></span><span class="pin s p-dc"><em>Washington, D.C.</em></span><span class="pin p-ad"><em>Addis Ababa</em></span>
       </div>
-      <p class="cap">Planned first: Addis Ababa. Every other light is where we mean to go.</p>
+      <p class="cap">The light starts in San Francisco, crosses the United States to Washington, D.C., and flies to Addis Ababa, where the first cohort is planned. In Africa, every other light is where we mean to go.</p>
     </div>
   </div>
 </section>
@@ -497,7 +584,7 @@ footer .legal{color:#fff;font-weight:600}
     <h2>Help the next ones grow.</h2>
     <div class="acts">
       <a class="btn ink" href="#join">Fund a cohort</a>
-      <a class="btn gold" href="#owners">Apply from Addis</a>
+      <a class="btn gold" href="#dc">For business owners</a>
     </div>
     <p class="mail"><a href="mailto:siben@pelas.ai">siben@pelas.ai</a> for funders and partners. <a href="mailto:hello@pelas.ai">hello@pelas.ai</a> for business owners.</p>
   </div>
@@ -513,6 +600,7 @@ footer .legal{color:#fff;font-weight:600}
     <p>PO Box 11, Spencerville, MD 20868, USA</p>
   </div>
 </footer>
+<p class="copied" role="status" aria-live="polite"></p>
 
 <script>
 (()=>{
@@ -567,33 +655,56 @@ const els=document.querySelectorAll('[data-on]');
 if(STILL)els.forEach(e=>e.classList.add('on'));
 else{const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');if(e.target.id==='mapwrap')spread();io.unobserve(e.target)}}),{threshold:.3});els.forEach(e=>io.observe(e))}
 
-/* The map, from real coastlines, as dots. A light starts at Addis Ababa and spreads. */
-const M={lon0:-19,lat0:38.5,step:1,rows:["........................................................................",".........................oo.o...........................................","...................ooooooooooo..........................................",".............ooooooooooooooooo..........................................","............ooooooooooooooooo...........................................","..........ooooooooooooooooooooo.........................................","..........oooooooooooooooooooooooo.....oooo.............................",".........ooooooooooooooooooooooooooo...ooooooooooooo....................",".........ooooooooooooooooooooooooooooooooooooooooooooo..................","........oooooooooooooooooooooooooooooooooooooooooooooo..................","......oooooooooooooooooooooooooooooooooooooooooooooo....................",".....oooooooooooooooooooooooooooooooooooooooooooooooo...................","....ooooooooooooooooooooooooooooooooooooooooooooooooo...................","....oooooooooooooooooooooooooooooooooooooooooooooooooo..................","...oooooooooooooooooooooooooooooooooooooooooooooooooooo.................","...oooooooooooooooooooooooooooooooooooooooooooooooooooo.................","..oooooooooooooooooooooooooooooooooooooooooooooooooooooo................","..oooooooooooooooooooooooooooooooooooooooooooooooooooooo................","...ooooooooooooooooooooooooooooooooooooooooooooooooooooo................","...ooooooooooooooooooooooooooooooooooooooooooooooooooooo................","...oooooooooooooooooooooooooooooooooooooooooooooooooooooo...............","...ooooooooooooooooooooooooooooooooooooooooooooooooooooooo..............","..oooooooooooooooooooooooooooooooooooooooooooooooooooooooo..............","..ooooooooooooooooooooooooooooooooooooooooooooooooooooooooo.............","..oooooooooooooooooooooooooooooooooooooooooooooooooooooeeeeeo...........","..oooooooooooooooooooooooooooooooooooooooooooooooooooooeeeeeeo..........","...oooooooooooooooooooooooooooooooooooooooooooooooooooeeeeeeeo..........","....ooooooooooooooooooooooooooooooooooooooooooooooooooeeeeeeeeo...oooo..",".....ooooooooooooooooooooooooooooooooooooooooooooooooeeeeeeeeeoooooooo..","......oooooooooooooooooooooooooooooooooooooooooooooooeeeeeeeeeeoooooo...","......ooooooooooooooooooooooooooooooooooooooooooooooeeeeeeeeeeeeeeeoo...",".......ooooooooooooooooooooooooooooooooooooooooooooooeeeeeeeeeeeeeooo...","........oooooooooooo....ooooooooooooooooooooooooooooooeeeeeeeeeeeooo....","..........ooo...oo......oooooooooooooooooooooooooooooooeeeeeeeeeooo.....","............................oooooooooooooooooooooooooooooeeoeoooooo.....",".............................ooooooooooooooooooooooooooooooooooooo......",".............................ooooooooooooooooooooooooooooooooooo........","............................ooooooooooooooooooooooooooooooooooo.........","............................oooooooooooooooooooooooooooooooooo..........","............................ooooooooooooooooooooooooooooooooo...........","............................oooooooooooooooooooooooooooooooo............",".............................oooooooooooooooooooooooooooooo.............","..............................ooooooooooooooooooooooooooooo.............","...............................ooooooooooooooooooooooooooo..............","...............................ooooooooooooooooooooooooooo..............","................................oooooooooooooooooooooooooo..............","................................oooooooooooooooooooooooooo..............","................................oooooooooooooooooooooooooo..............","................................ooooooooooooooooooooooooooo.............",".................................oooooooooooooooooooooooooo.............",".................................oooooooooooooooooooooooooo.............","................................oooooooooooooooooooooooooooo........o...","...............................ooooooooooooooooooooooooooooo.......oo...","...............................ooooooooooooooooooooooooooooo......ooo...","...............................oooooooooooooooooooooooooooo.....ooooo...","...............................ooooooooooooooooooooooooooo.....oooooo...","...............................ooooooooooooooooooooooooo.......ooooo....","................................ooooooooooooooooooooooo........ooooo....","................................oooooooooooooooooooooo.........ooooo....","................................oooooooooooooooooooooo.........oooo.....",".................................ooooooooooooooooooooo........ooooo.....",".................................oooooooooooooooooooooo.......ooooo.....",".................................oooooooooooooooooooooo........ooo......","..................................ooooooooooooooooooo..........ooo......","..................................oooooooooooooooooo....................","..................................oooooooooooooooooo....................","...................................ooooooooooooooooo....................","....................................ooooooooooooooo.....................","....................................oooooooooooooo......................",".....................................oooooooooooo.......................",".....................................ooooooooooo........................",".....................................oooooooooo.........................",".....................................oooo...............................","........................................................................","........................................................................"]},mc=document.getElementById('map'),mw=mc.parentNode,rows=M.rows.length,cols=M.rows[0].length,AD=[38.74,9.03],SP=12;
-const at=(lon,lat)=>[(lon-M.lon0)/(cols*M.step),(M.lat0-lat)/(rows*M.step)],away=(lon,lat)=>Math.hypot(lon-AD[0],lat-AD[1]);
+/* The map, from real coastlines, as dots. The light starts in San Francisco, crosses the United States to Washington, flies to Addis Ababa and spreads across Africa (the Owner, 12-16). One camera looks at it; a framing is [centre longitude, centre latitude, degrees across the box]. At the Africa framing every dot is drawn where it was before (both grids are one degree). */
+const M={lon0:-19,lat0:38.5,step:1,rows:["........................................................................",".........................oo.o...........................................","...................ooooooooooo..........................................",".............ooooooooooooooooo..........................................","............ooooooooooooooooo...........................................","..........ooooooooooooooooooooo.........................................","..........oooooooooooooooooooooooo.....oooo.............................",".........ooooooooooooooooooooooooooo...ooooooooooooo....................",".........ooooooooooooooooooooooooooooooooooooooooooooo..................","........oooooooooooooooooooooooooooooooooooooooooooooo..................","......oooooooooooooooooooooooooooooooooooooooooooooo....................",".....oooooooooooooooooooooooooooooooooooooooooooooooo...................","....ooooooooooooooooooooooooooooooooooooooooooooooooo...................","....oooooooooooooooooooooooooooooooooooooooooooooooooo..................","...oooooooooooooooooooooooooooooooooooooooooooooooooooo.................","...oooooooooooooooooooooooooooooooooooooooooooooooooooo.................","..oooooooooooooooooooooooooooooooooooooooooooooooooooooo................","..oooooooooooooooooooooooooooooooooooooooooooooooooooooo................","...ooooooooooooooooooooooooooooooooooooooooooooooooooooo................","...ooooooooooooooooooooooooooooooooooooooooooooooooooooo................","...oooooooooooooooooooooooooooooooooooooooooooooooooooooo...............","...ooooooooooooooooooooooooooooooooooooooooooooooooooooooo..............","..oooooooooooooooooooooooooooooooooooooooooooooooooooooooo..............","..ooooooooooooooooooooooooooooooooooooooooooooooooooooooooo.............","..oooooooooooooooooooooooooooooooooooooooooooooooooooooeeeeeo...........","..oooooooooooooooooooooooooooooooooooooooooooooooooooooeeeeeeo..........","...oooooooooooooooooooooooooooooooooooooooooooooooooooeeeeeeeo..........","....ooooooooooooooooooooooooooooooooooooooooooooooooooeeeeeeeeo...oooo..",".....ooooooooooooooooooooooooooooooooooooooooooooooooeeeeeeeeeoooooooo..","......oooooooooooooooooooooooooooooooooooooooooooooooeeeeeeeeeeoooooo...","......ooooooooooooooooooooooooooooooooooooooooooooooeeeeeeeeeeeeeeeoo...",".......ooooooooooooooooooooooooooooooooooooooooooooooeeeeeeeeeeeeeooo...","........oooooooooooo....ooooooooooooooooooooooooooooooeeeeeeeeeeeooo....","..........ooo...oo......oooooooooooooooooooooooooooooooeeeeeeeeeooo.....","............................oooooooooooooooooooooooooooooeeoeoooooo.....",".............................ooooooooooooooooooooooooooooooooooooo......",".............................ooooooooooooooooooooooooooooooooooo........","............................ooooooooooooooooooooooooooooooooooo.........","............................oooooooooooooooooooooooooooooooooo..........","............................ooooooooooooooooooooooooooooooooo...........","............................oooooooooooooooooooooooooooooooo............",".............................oooooooooooooooooooooooooooooo.............","..............................ooooooooooooooooooooooooooooo.............","...............................ooooooooooooooooooooooooooo..............","...............................ooooooooooooooooooooooooooo..............","................................oooooooooooooooooooooooooo..............","................................oooooooooooooooooooooooooo..............","................................oooooooooooooooooooooooooo..............","................................ooooooooooooooooooooooooooo.............",".................................oooooooooooooooooooooooooo.............",".................................oooooooooooooooooooooooooo.............","................................oooooooooooooooooooooooooooo........o...","...............................ooooooooooooooooooooooooooooo.......oo...","...............................ooooooooooooooooooooooooooooo......ooo...","...............................oooooooooooooooooooooooooooo.....ooooo...","...............................ooooooooooooooooooooooooooo.....oooooo...","...............................ooooooooooooooooooooooooo.......ooooo....","................................ooooooooooooooooooooooo........ooooo....","................................oooooooooooooooooooooo.........ooooo....","................................oooooooooooooooooooooo.........oooo.....",".................................ooooooooooooooooooooo........ooooo.....",".................................oooooooooooooooooooooo.......ooooo.....",".................................oooooooooooooooooooooo........ooo......","..................................ooooooooooooooooooo..........ooo......","..................................oooooooooooooooooo....................","..................................oooooooooooooooooo....................","...................................ooooooooooooooooo....................","....................................ooooooooooooooo.....................","....................................oooooooooooooo......................",".....................................oooooooooooo.......................",".....................................ooooooooooo........................",".....................................oooooooooo.........................",".....................................oooo...............................","........................................................................","........................................................................"],us:{lon0:-126,lat0:50.5,step:1,rows:[".............................................................","...oooooooooooooooooooooooooooo..............................",".oo.oooooooooooooooooooooooooooooooooo.......................","..ooooooooooooooooooooooooooooooooooooooo...............oo...","..ooooooooooooooooooooooooooooooooooooooooo.............oo...","..oooooooooooooooooooooooooooooooooooooooooo.......oooooooo..","..oooooooooooooooooooooooooooooooooooooooooo.....oooooooo....","..oooooooooooooooooooooooooooooooooooooooooo...oooooooo......","..ooooooooooooooooooooooooooooooooooooooooo.ooooooooooo......","..oooooooooooooooooooooooooooooooooooooooooooooooooo.o.......","..oooooooooooooooooooooooooooooooooooooooooooooooooo.........","..ooooooooooooooooooooooooooooooooooooooooooooooooo..........","...oooooooooooooooooooooooooooooooooooooooooooooooo..........","....oooooooooooooooooooooooooooooooooooooooooooooo...........","....oooooooooooooooooooooooooooooooooooooooooooooo...........",".....ooooooooooooooooooooooooooooooooooooooooooooo...........",".......ooooooooooooooooooooooooooooooooooooooooo.............",".........oooooooooooooooooooooooooooooooooooooo..............",".............oooooooooooooooooooooooooooooooo................","....................ooooooooooooooooooooooooo................",".....................oooooooooooooooo...ooooo................",".........................oooooo............oo................","..........................ooo..............oo................","...........................oo...............oo...............","............................o...............oo...............",".............................................................","............................................................."]}},mc=document.getElementById('map'),mw=mc.parentNode,rows=M.rows.length,cols=M.rows[0].length,SF=[-122.42,37.77],DC=[-77.04,38.91],AD=[38.74,9.03],SP=12,SU=18;
+const AF=[M.lon0+cols*M.step/2,M.lat0-rows*M.step/2,cols*M.step],US=[-95.8,37.2,64];
+const at=(lon,lat)=>[(lon-M.lon0)/(cols*M.step),(M.lat0-lat)/(rows*M.step)],gap=(o,lon,lat)=>Math.hypot(lon-o[0],lat-o[1]),away=(lon,lat)=>gap(AD,lon,lat);
 const dots=[],cel=[];let reach=0;
-{const R=rnd(5);for(let y=0;y<rows;y++)for(let x=0;x<cols;x++){const ch=M.rows[y][x];if(ch==='.')continue;
-  const d=away(M.lon0+(x+.5)*M.step,M.lat0-(y+.5)*M.step);reach=Math.max(reach,d);dots.push({x,y,e:ch==='e',d,h:R()})}}
-/* The light cycles: it spreads from Addis, holds with the continent lit, fades, rests, and spreads again (the Owner, 12-07). Paused while the map is off screen. */
+{const R=rnd(5),add=(G,o,us)=>{for(let y=0;y<G.rows.length;y++)for(let x=0;x<G.rows[0].length;x++){const ch=G.rows[y][x];if(ch==='.')continue;
+  const lon=G.lon0+(x+.5)*G.step,lat=G.lat0-(y+.5)*G.step,d=gap(o,lon,lat);if(!us)reach=Math.max(reach,d);dots.push({lon,lat,us,e:ch==='e',d,h:R()})}};
+ add(M,AD,0);add(M.us,SF,1)}
+/* The crossing is the great circle from Washington to Addis Ababa, in sixty steps. */
+const rad=Math.PI/180,v3=p=>[Math.cos(p[1]*rad)*Math.cos(p[0]*rad),Math.cos(p[1]*rad)*Math.sin(p[0]*rad),Math.sin(p[1]*rad)],gA=v3(DC),gB=v3(AD),om=Math.acos(gA[0]*gB[0]+gA[1]*gB[1]+gA[2]*gB[2]);
+const gc=s=>{const a=Math.sin((1-s)*om)/Math.sin(om),b=Math.sin(s*om)/Math.sin(om);return[Math.atan2(a*gA[1]+b*gB[1],a*gA[0]+b*gB[0])/rad,Math.asin(a*gA[2]+b*gB[2])/rad]};
+const PT=Array.from({length:61},(_,i)=>gc(i/60));
+/* A round: the United States lights from San Francisco; half a second after Washington is lit the light crosses (TF seconds) and the camera goes with it; Africa lights from Addis as it did before, holds and fades (the Owner, 12-07: it cycles); the picture dips to dark and the round starts again. Paused while the map is off screen. */
 const ease=x=>x*x*(3-2*x),clip=x=>Math.max(0,Math.min(1,x));
-let ct=0,lt=0,raf=0,seen=false,vis=false,mS=1,mC=1;const mH=2.6,mD=2.4,mR=.9;
-function st(){if(STILL)return[1e9,1];if(!seen)return[-1e9,1];const t=ct%mC,top=mS*SP-6;
-  if(t<mS)return[t*SP-6,1];if(t<mS+mH)return[top,1];if(t<mS+mH+mD)return[top,1-ease((t-mS-mH)/mD)];return[top,0]}
-function dm(){const d=Math.min(devicePixelRatio||1,2),r=mc.getBoundingClientRect(),c=mc.getContext('2d'),u=r.width/cols,w=Math.round(r.width*d),h=Math.round(u*rows*d);
-  if(mc.width!==w||mc.height!==h){mc.width=w;mc.height=h}
-  c.setTransform(d,0,0,d,0,0);c.clearRect(0,0,r.width,u*rows);
-  const [front,F]=st();
-  for(const p of dots){const f=front-p.d,a=clip(f/6)*F,k=Math.exp(-Math.min(f*f/14,60))*F,cx=(p.x+.5)*u,cy=(p.y+.5)*u;
-    if(a<1){c.fillStyle='rgba(255,255,255,'+(.2*(1-a)).toFixed(3)+')';c.beginPath();c.arc(cx,cy,u*.24,0,7);c.fill()}
-    const l=Math.min(1,(p.e?.62+.33*p.h:.22+.55*p.h*p.h)*a+.75*k);
-    if(l>.01){c.fillStyle='rgba(245,197,24,'+l.toFixed(3)+')';c.beginPath();c.arc(cx,cy,u*((p.e?.31:.25)+.1*k),0,7);c.fill()}}
-  if(!STILL)for(const q of cel)q.el.style.opacity=(clip((front-q.d-3)/8)*F).toFixed(3)}
-mS=(reach+24)/SP;mC=mS+mH+mD+mR;
+let ct=0,lt=0,raf=0,seen=false,vis=false;
+const dDC=gap(SF,DC[0],DC[1]),tD=(dDC+12)/SU+.5,TF=3,tL=tD+TF,mS=(reach+24)/SP,mH=2.6,mD=2.4,mR=1.1,tF=tL+mS+mH,tR=tF+mD,mC=tR+mR;
+/* Where the round stands: t seconds in; the flight s (0 to 1) and its eased place e; the camera c; the two fronts in degrees; the fade F; the dip G; and m, 1 while the camera moves. */
+function st(){
+  if(STILL)return{t:1e9,s:1,e:1,c:AF,fU:1e9,fA:1e9,F:1,G:1,m:0};
+  if(!seen)return{t:0,s:0,e:0,c:US,fU:-1e9,fA:-1e9,F:1,G:1,m:0};
+  const t=ct%mC,s=clip((t-tD)/TF),e=ease(s),x=(t-tR)/mR;
+  return{t,s,e,c:x>=.5||s<=0?US:s>=1?AF:[US[0]+(AF[0]-US[0])*e,US[1]+(AF[1]-US[1])*e,US[2]+(AF[2]-US[2])*e+256*e*(1-e)],
+    fU:t*SU-6,fA:t<tL?-1e9:Math.min(t-tL,mS)*SP-6,F:t<tF?1:t<tR?1-ease((t-tF)/mD):0,G:x<0?1:x<.4?1-x/.4:x<.6?0:(x-.6)/.4,m:clip(Math.min(s,1-s)/.12)}}
+const pins=[['.p-sf',SF,()=>1],['.p-dc',DC,S=>.45+.55*clip((S.fU-dDC)/6)*S.F],['.p-ad',AD,S=>clip((S.t-tL)/.5+1)]].map(p=>({el:mw.querySelector(p[0]),o:p[1],a:p[2]}));
+function dm(){const d=Math.min(devicePixelRatio||1,2),r=mc.getBoundingClientRect(),c=mc.getContext('2d'),w=r.width,h=w*rows/cols,pw=Math.round(w*d),ph=Math.round(h*d);
+  if(mc.width!==pw||mc.height!==ph){mc.width=pw;mc.height=ph}
+  c.setTransform(d,0,0,d,0,0);c.clearRect(0,0,w,h);
+  /* A place on the map is at x = lon*u+ox, y = oy-lat*u. While the camera moves, everything fades towards the rim of the box, so nothing is cut off by it. */
+  const S=st(),u=w/S.c[2],ox=w/2-S.c[0]*u,oy=h/2+S.c[1]*u,rim=(x,y)=>clip(Math.min(x,w-x)/(w*.07))*clip(Math.min(y,h-y)/(h*.07)),soft=(x,y)=>S.G*(1-S.m*(1-rim(x,y)));
+  for(const p of dots){const x=p.lon*u+ox,y=oy-p.lat*u;if(x<-u||x>w+u||y<-u||y>h+u)continue;
+    const f=(p.us?S.fU:S.fA)-p.d,a=clip(f/6)*S.F,k=Math.exp(-Math.min(f*f/14,60))*S.F,v=soft(x,y);
+    if(a<1){c.fillStyle='rgba(255,255,255,'+(.2*(1-a)*v).toFixed(3)+')';c.beginPath();c.arc(x,y,u*.24,0,7);c.fill()}
+    const l=Math.min(1,(p.e?.62+.33*p.h:.22+.55*p.h*p.h)*a+.75*k)*v;
+    if(l>.01){c.fillStyle='rgba(245,197,24,'+l.toFixed(3)+')';c.beginPath();c.arc(x,y,u*((p.e?.31:.25)+.1*k),0,7);c.fill()}}
+  /* The crossing: a trail along the great circle, brightest at its head, gone soon after it lands. */
+  if(S.s>0&&S.t<tL+1.2){const n=S.e*60,ta=Math.min(1,(tL+1.2-S.t)/1.2),hd=gc(S.e);c.lineWidth=1.6;c.lineCap='round';
+    for(let i=0;i<n;i++){const a=PT[i],b=i+1>n?hd:PT[i+1],x=a[0]*u+ox,y=oy-a[1]*u;
+      c.strokeStyle='rgba(255,214,110,'+(ta*soft(x,y)*(.1+.8*Math.pow(Math.min(i+1,n)/n,2))).toFixed(3)+')';c.beginPath();c.moveTo(x,y);c.lineTo(b[0]*u+ox,oy-b[1]*u);c.stroke()}
+    if(S.s<1){c.shadowColor='rgba(255,214,110,.9)';c.shadowBlur=14*d;c.fillStyle='#FFF6D0';c.beginPath();c.arc(hd[0]*u+ox,oy-hd[1]*u,2.8,0,7);c.fill();c.shadowBlur=0}}
+  if(!STILL)for(const q of cel)q.el.style.opacity=(clip((S.fA-q.d-3)/8)*S.F).toFixed(3);
+  for(const p of pins){const x=p.o[0]*u+ox,y=oy-p.o[1]*u,e=p.el.style;e.left=(x/w*100).toFixed(2)+'%';e.top=(y/h*100).toFixed(2)+'%';e.opacity=(rim(x,y)*S.G*p.a(S)).toFixed(3);e.setProperty('--l',(1-S.m).toFixed(3))}
+  mw.classList.toggle('lit',STILL||S.t>=tL&&S.t<tF)}
 function tick(now){if(!vis){raf=0;lt=0;return}if(lt)ct+=Math.min(.1,(now-lt)/1000);lt=now;dm();raf=requestAnimationFrame(tick)}
 function go(){if(seen&&vis&&!raf)raf=requestAnimationFrame(tick)}
 function spread(){seen=true;vis=true;mw.classList.add('anim');go()}
 if(!STILL)new IntersectionObserver(es=>{vis=es[0].isIntersecting;go()}).observe(mw);
 dm();addEventListener('resize',dm);
-/* Cities the light reaches, nearest first: six in Ethiopia, then the continent. */
+/* With motion off the card shows Africa lit and nothing else, so its description and its caption say only that. */
+if(STILL){mc.setAttribute('aria-label','A map of Africa drawn in dots, lit from Addis Ababa.');mw.parentNode.querySelector('.cap').textContent='Planned first in Africa: Addis Ababa. Every other light is where we mean to go.'}
+/* Cities the light reaches in Africa, nearest first: six in Ethiopia, then the continent. */
 const CT=[[39.27,8.54],[38.48,7.06],[37.39,11.59],[41.87,9.6],[39.47,13.5],[36.83,7.67],
  [43.15,11.59],[38.93,15.32],[45.32,2.05],[31.58,4.85],[32.56,15.5],[36.82,-1.29],[39.66,-4.04],[32.58,.35],[30.06,-1.95],[29.36,-3.38],[39.28,-6.79],
  [31.24,30.04],[29.92,31.2],[13.19,32.89],[10.18,36.81],[3.06,36.75],[-7.59,33.57],
@@ -601,7 +712,7 @@ const CT=[[39.27,8.54],[38.48,7.06],[37.39,11.59],[41.87,9.6],[39.47,13.5],[36.8
  [9.7,4.05],[11.52,3.87],[15.27,-4.44],[13.23,-8.84],[27.47,-11.66],[28.32,-15.39],[33.79,-13.96],[31.05,-17.83],[32.57,-25.97],[28.05,-26.2],[31.02,-29.86],[25.91,-24.65],[17.08,-22.56],[18.42,-33.92],[47.51,-18.88]];
 const put=(el,lon,lat)=>{const q=at(lon,lat);el.style.left=q[0]*100+'%';el.style.top=q[1]*100+'%'};
 for(const c of CT){const i=document.createElement('i');i.className='city';put(i,c[0],c[1]);i.style.setProperty('--d',(away(c[0],c[1])/SP+.3).toFixed(2)+'s');mw.appendChild(i);cel.push({el:i,d:away(c[0],c[1])})}
-put(mw.querySelector('.pin'),AD[0],AD[1]);{const q=at(AD[0],AD[1]);mw.style.setProperty('--ax',q[0]*100+'%');mw.style.setProperty('--ay',q[1]*100+'%')}
+{const q=at(AD[0],AD[1]);mw.style.setProperty('--ax',q[0]*100+'%');mw.style.setProperty('--ay',q[1]*100+'%')}
 
 /* The field of Meskel daisies at the end. */
 const fld=document.getElementById('field');
@@ -609,6 +720,12 @@ const fld=document.getElementById('field');
  for(let i=0;i<n;i++){const x=14+(i+R()*.9)*(1172/n),ht=46+Math.pow(R(),1.35)*168,s=.6+R()*.8,sw=(R()-.5)*28,tx=x+sw*.4,ty=250-ht;
   h+='<g class="fl" style="--d:'+(R()*1.5).toFixed(2)+'s"><path d="M'+x.toFixed(1)+' 250Q'+(x+sw).toFixed(1)+' '+(250-ht*.5).toFixed(1)+' '+tx.toFixed(1)+' '+ty.toFixed(1)+'"/><use href="#daisy" transform="translate('+tx.toFixed(1)+' '+ty.toFixed(1)+') scale('+s.toFixed(2)+') rotate('+(R()*44-22).toFixed(0)+')"/></g>'}
  fld.insertAdjacentHTML('beforeend',h)}
+/* Email links: a computer with no mail app set up does nothing with a mailto link, so a click also copies the address and says so (the Owner, 12-19). */
+{const note=document.querySelector('.copied');let nt;
+ const say=t=>{note.textContent=t;note.classList.add('on');clearTimeout(nt);nt=setTimeout(()=>note.classList.remove('on'),7000)};
+ document.querySelectorAll('a[href^="mailto:"]').forEach(a=>a.addEventListener('click',()=>{
+   const addr=a.getAttribute('href').slice(7).split('?')[0];
+   try{navigator.clipboard.writeText(addr).then(()=>say('Copied '+addr+'. If no email opened, paste it into a new message.'),()=>say('Write to '+addr+'.'))}catch(e){say('Write to '+addr+'.')}}))}
 })();
 </script>
 </body>
