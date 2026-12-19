@@ -199,6 +199,15 @@ h1 span{display:block}
 .d-fund{background:var(--night);border:1px solid var(--night);color:#fff}
 .d-fund p,.d-fund li{color:rgba(255,255,255,.82)}
 .d-own{background:var(--card);border:1px solid var(--line)}
+/* The funders' form: three boxes and one button, so a funder never needs a mail app (the Owner, 12-19). */
+.ask{display:grid;gap:.75rem;width:100%;max-width:27rem;margin-top:auto}
+.ask label{display:grid;gap:.3rem;font-size:.9rem;font-weight:600;color:rgba(255,255,255,.82)}
+.ask input{font:inherit;font-weight:400;font-size:1rem;padding:.75rem .95rem;border-radius:12px;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.07);color:#fff}
+.ask input:focus{border-color:var(--gold);outline:none}
+.ask .btn{justify-content:center;margin-top:.35rem;font-family:inherit;cursor:pointer}
+.ask .btn:disabled{opacity:.6;cursor:wait}
+.ask .hp{display:none}
+.ask .sent{margin:0;min-height:1.5em;color:var(--gold);font-weight:600}
 
 .next{padding-top:0}
 .mapbox{position:relative;overflow:hidden;background:var(--night);color:#fff;border-radius:28px;padding:3.5rem;display:grid;grid-template-columns:.8fr 1.2fr;gap:2rem 3rem;align-items:center}
@@ -272,7 +281,7 @@ footer .legal{color:#fff;font-weight:600}
   .caps,.d-fund{gap:1.25rem}
   .d-fund{display:flex!important;gap:0}
   .d-fund>div{display:contents}
-  .d-fund .btn,.d-fund .mail{order:1}
+  .d-fund .ask,.d-fund .mail{order:1}
   .d-fund .btn{margin-top:.4rem}
   .cty{padding:1.6rem}
   .two{padding-top:2rem}
@@ -511,8 +520,16 @@ footer .legal{color:#fff;font-weight:600}
         <p>For AI labs, foundations and funders who believe AI should benefit everyone. A fixed number of firms, a fixed length, a budget that shows every line, and a report date.</p>
         <p>Two ways to start: provide the seats for a cohort, or fund the cohort itself.</p>
         <p>Pelas AI is a company you contract with: a fixed deliverable, and a budget that shows where every dollar goes.</p>
-        <a class="btn gold" href="mailto:siben@pelas.ai?subject=Concept%20note%20request">Ask for the concept note</a>
-        <p class="mail"><a href="mailto:siben@pelas.ai">siben@pelas.ai</a></p>
+        <form class="ask" action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="3894a00c-7680-42ae-b072-6f213103d066"><input type="hidden" name="subject" value="Concept note request"><input type="hidden" name="from_name" value="pelas.ai">
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label>Your name<input name="name" required autocomplete="name"></label>
+          <label>Email<input type="email" name="email" required autocomplete="email"></label>
+          <label>Organization<input name="organization" autocomplete="organization"></label>
+          <button class="btn gold" type="submit">Ask for the concept note</button>
+          <p class="sent" role="status" aria-live="polite"></p>
+        </form>
+        <p class="mail">Or write to <a href="mailto:siben@pelas.ai">siben@pelas.ai</a></p>
       </div>
       <div>
         <p>You receive:</p>
@@ -720,6 +737,11 @@ const fld=document.getElementById('field');
  for(let i=0;i<n;i++){const x=14+(i+R()*.9)*(1172/n),ht=46+Math.pow(R(),1.35)*168,s=.6+R()*.8,sw=(R()-.5)*28,tx=x+sw*.4,ty=250-ht;
   h+='<g class="fl" style="--d:'+(R()*1.5).toFixed(2)+'s"><path d="M'+x.toFixed(1)+' 250Q'+(x+sw).toFixed(1)+' '+(250-ht*.5).toFixed(1)+' '+tx.toFixed(1)+' '+ty.toFixed(1)+'"/><use href="#daisy" transform="translate('+tx.toFixed(1)+' '+ty.toFixed(1)+') scale('+s.toFixed(2)+') rotate('+(R()*44-22).toFixed(0)+')"/></g>'}
  fld.insertAdjacentHTML('beforeend',h)}
+/* The funders' form sends without leaving the page; if it can't, it says where to write. */
+{const f=document.querySelector('.ask');if(f){const b=f.querySelector('button'),s=f.querySelector('.sent');
+ f.addEventListener('submit',async e=>{e.preventDefault();b.disabled=true;s.textContent='Sending…';let ok=false;
+  try{const r=await fetch(f.action,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))});ok=(await r.json()).success}catch(x){}
+  b.disabled=false;if(ok){f.reset();s.textContent='Thank you. Your request is in, and a reply will come from siben@pelas.ai.'}else s.textContent='That did not send. Please write to siben@pelas.ai.'})}}
 /* Email links: a computer with no mail app set up does nothing with a mailto link, so a click also copies the address and says so (the Owner, 12-19). */
 {const note=document.querySelector('.copied');let nt;
  const say=t=>{note.textContent=t;note.classList.add('on');clearTimeout(nt);nt=setTimeout(()=>note.classList.remove('on'),7000)};
